@@ -1,0 +1,11 @@
+{
+  "name": "user-management-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node ./node_modules/vite/bin/vite.js --open index202400048.html"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}
